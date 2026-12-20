@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "thinkingraven",
+  "description": "Claude Code plugins by Vishal Bhardwaj.",
+  "owner": {
+    "name": "Vishal Bhardwaj"
+  },
+  "plugins": [
+    {
+      "name": "agentic-ai-skills",
+      "source": "./",
+      "description": "Eleven skills for designing, building and reviewing LLM agents and multi-agent systems.",
+      "category": "development",
+      "homepage": "https://thinkingraven.com"
+    }
+  ]
+}

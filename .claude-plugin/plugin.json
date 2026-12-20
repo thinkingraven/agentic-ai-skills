@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "agentic-ai-skills",
+  "version": "0.1.0",
+  "description": "Eleven skills for designing, building and reviewing LLM agents and multi-agent systems: system design, prompts, tool loops, gated pipelines, routing, fan-out, evaluator-optimizer loops, memory, data tools, agentic RAG and evaluation.",
+  "author": {
+    "name": "Vishal Bhardwaj",
+    "url": "https://thinkingraven.com"
+  },
+  "homepage": "https://thinkingraven.com",
+  "license": "MIT",
+  "keywords": ["agents", "multi-agent", "llm", "rag", "evaluation", "prompting"]
+}
